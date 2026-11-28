@@ -1,17 +1,22 @@
 Evenfield digest
-Data as of block 42507563.
+Data as of block 42551794.
 
 New launches:
-- G (G)
-- AURA (AURA)
-- GIWORA Test Token (GWR)
-- Airdrop Finder (AF)
+- TRAVEL (TRVL)
+- gg (GG)
+- Cat Anvora (CANVORA)
+- Kokob (KB)
+- Ahmet (AHMET)
+- gAmmora (MMRA)
+- kkkon (KKKON)
+- artbtc (ARTBTC)
+- Feridas Demo (FERIDAS)
 
 New graduations:
-- Aiai Rocket (AIAI)
+- test (TEST)
 
-This week: 83 new launches.
+This week: 90 new launches.
 Closest to graduation:
 - KongPad Test (KPTEST): 99.04%
+- gg (GG): 99%
 - GIWA (GIWA): 99%
-- Quick Launch Test (QLT): 99%

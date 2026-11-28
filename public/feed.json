@@ -1,47 +1,72 @@
 {
- "generatedAt": "2026-11-28T09:26:11.658Z",
- "headBlock": 42507563,
+ "generatedAt": "2026-11-28T21:46:02.760Z",
+ "headBlock": 42551794,
  "newLaunches": [
   {
-   "name": "G (G)",
-   "curve": "0xd303b4413661F07c56f253F44509D1664eB2F790",
-   "block": 42496987
+   "name": "TRAVEL (TRVL)",
+   "curve": "0x06D0B4E26231D3662D510deF21f5E5592b7Ef797",
+   "block": 42550948
   },
   {
-   "name": "AURA (AURA)",
-   "curve": "0xB37a958A9909bD3187f8f38848b3AB9d4B998226",
-   "block": 42494205
+   "name": "gg (GG)",
+   "curve": "0xdc6362623Cc61047Fd22966039d23A1D96740667",
+   "block": 42544256
   },
   {
-   "name": "GIWORA Test Token (GWR)",
-   "curve": "0x63E1EE5604bc0a95f1fE5AA551Ef622D27159Eea",
-   "block": 42492813
+   "name": "Cat Anvora (CANVORA)",
+   "curve": "0xEF2fCDfbE98225729d3E0Eb58120DC7EB67b862D",
+   "block": 42544178
   },
   {
-   "name": "Airdrop Finder (AF)",
-   "curve": "0x02701a8148e50095bCf8706913788e086e0210AD",
-   "block": 42477697
+   "name": "Kokob (KB)",
+   "curve": "0xE079EF2C8F163E6f87eB06b9f45f07d1141a9d92",
+   "block": 42541293
+  },
+  {
+   "name": "Ahmet (AHMET)",
+   "curve": "0x4A45eDF10788a8F4d0240157be39AB85422BB726",
+   "block": 42539499
+  },
+  {
+   "name": "gAmmora (MMRA)",
+   "curve": "0xA2556A0EF4b50EA000Df629287E16bc90aac6F1B",
+   "block": 42536739
+  },
+  {
+   "name": "kkkon (KKKON)",
+   "curve": "0xb73e361f83f589C5A9c245Ed0625753F4264C591",
+   "block": 42535570
+  },
+  {
+   "name": "artbtc (ARTBTC)",
+   "curve": "0x7401D0981a33B495Da1E17C4B98B2dDfDbcc47e6",
+   "block": 42533516
+  },
+  {
+   "name": "Feridas Demo (FERIDAS)",
+   "curve": "0xF58d04f041bF19a255fAC93F8b964AD7e06C8D5E",
+   "block": 42521079
   }
  ],
  "newGraduations": [
   {
-   "name": "Aiai Rocket (AIAI)",
-   "curve": "0x7Bec0BF8298C74E63e46Fc5B9c629F44b9F0CB22"
+   "name": "test (TEST)",
+   "curve": "0xdB2c5074a4c1501Be5F860020360D7B187C7Ab21"
   }
  ],
  "weekly": {
-  "newLaunches": 83,
+  "newLaunches": 90,
   "closestToGraduation": [
    {
     "name": "KongPad Test (KPTEST)",
     "progressPct": 99.04
    },
    {
-    "name": "GIWA (GIWA)",
+    "name": "gg (GG)",
     "progressPct": 99
    },
    {
-    "name": "Quick Launch Test (QLT)",
+    "name": "GIWA (GIWA)",
     "progressPct": 99
    }
   ]
