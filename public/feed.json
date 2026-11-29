@@ -1,73 +1,102 @@
 {
- "generatedAt": "2026-11-28T21:46:02.760Z",
- "headBlock": 42551794,
+ "generatedAt": "2026-11-29T09:11:00.920Z",
+ "headBlock": 42592787,
  "newLaunches": [
   {
-   "name": "TRAVEL (TRVL)",
-   "curve": "0x06D0B4E26231D3662D510deF21f5E5592b7Ef797",
-   "block": 42550948
+   "name": "CRY (CRY)",
+   "curve": "0x35139a05C790D0B1331c2e7d6e48Ed67B98b2ac1",
+   "block": 42591150
   },
   {
-   "name": "gg (GG)",
-   "curve": "0xdc6362623Cc61047Fd22966039d23A1D96740667",
-   "block": 42544256
+   "name": "ninja (NINJA)",
+   "curve": "0x7AAFD1aA2913f88398e92FCe44A1510d6eB224CD",
+   "block": 42588439
   },
   {
-   "name": "Cat Anvora (CANVORA)",
-   "curve": "0xEF2fCDfbE98225729d3E0Eb58120DC7EB67b862D",
-   "block": 42544178
+   "name": "Test peel (TP)",
+   "curve": "0xdE57e678c261Ef8068cf93271d8FC74FBbb7f51F",
+   "block": 42584555
   },
   {
-   "name": "Kokob (KB)",
-   "curve": "0xE079EF2C8F163E6f87eB06b9f45f07d1141a9d92",
-   "block": 42541293
+   "name": "Kopi Tubruk Club (TUBRUK)",
+   "curve": "0x1701161049D8CA050e0f380BBC1F2323b7326087",
+   "block": 42583800
   },
   {
-   "name": "Ahmet (AHMET)",
-   "curve": "0x4A45eDF10788a8F4d0240157be39AB85422BB726",
-   "block": 42539499
+   "name": "Stage2 Test Token (ST2TEST)",
+   "curve": "0x149533B7CE58153290919e8791abD4c401CC71b4",
+   "block": 42583182
   },
   {
-   "name": "gAmmora (MMRA)",
-   "curve": "0xA2556A0EF4b50EA000Df629287E16bc90aac6F1B",
-   "block": 42536739
+   "name": "SSS (SSS)",
+   "curve": "0xfF3AA7B4aEb3ad3DfAb435C0D2021552170ff215",
+   "block": 42583158
   },
   {
-   "name": "kkkon (KKKON)",
-   "curve": "0xb73e361f83f589C5A9c245Ed0625753F4264C591",
-   "block": 42535570
+   "name": "Ammora Doge (ADOGE)",
+   "curve": "0xAD60c0bdD84C60aef1BCcF2F9E824A8Ddd2B0f55",
+   "block": 42579109
   },
   {
-   "name": "artbtc (ARTBTC)",
-   "curve": "0x7401D0981a33B495Da1E17C4B98B2dDfDbcc47e6",
-   "block": 42533516
+   "name": "Catseye (CTS)",
+   "curve": "0x0c7A5f45dD35c87dE38A6C42738723546095474B",
+   "block": 42578892
   },
   {
-   "name": "Feridas Demo (FERIDAS)",
-   "curve": "0xF58d04f041bF19a255fAC93F8b964AD7e06C8D5E",
-   "block": 42521079
+   "name": "Grand theft manual (GTM)",
+   "curve": "0xab8F803D6d455655Ebc8562223037d16D7c68Eb0",
+   "block": 42574324
+  },
+  {
+   "name": "Grand theft manual (GTM)",
+   "curve": "0x47c439e0bBe610C9E217dF70D7B1Bc83B07aCE1d",
+   "block": 42571778
+  },
+  {
+   "name": "My Test Token (MTT)",
+   "curve": "0x3a3F34fE45d9AE1Ed9A6F4bA6e7C7d548e98005C",
+   "block": 42569065
+  },
+  {
+   "name": "SERDAL (SERDAL)",
+   "curve": "0xA2e6127A27f284Fd9bE16A576c47faDeCD4c18B4",
+   "block": 42559563
+  },
+  {
+   "name": "test (TST)",
+   "curve": "0x72421B1b53393E5f6322c24072C76273Ae3C67AB",
+   "block": 42556892
+  },
+  {
+   "name": "moma (MOMA)",
+   "curve": "0x4809327a6eF71A599472A468f47A89a014F434FB",
+   "block": 42553164
   }
  ],
  "newGraduations": [
   {
-   "name": "test (TEST)",
-   "curve": "0xdB2c5074a4c1501Be5F860020360D7B187C7Ab21"
+   "name": "gg (GG)",
+   "curve": "0xdc6362623Cc61047Fd22966039d23A1D96740667"
+  },
+  {
+   "name": "GIWA (GIWA)",
+   "curve": "0x6B9C77E553b348b193eF3eC15797DD7f1E3EC74e"
   }
  ],
  "weekly": {
-  "newLaunches": 90,
+  "newLaunches": 91,
   "closestToGraduation": [
    {
     "name": "KongPad Test (KPTEST)",
     "progressPct": 99.04
    },
    {
-    "name": "gg (GG)",
+    "name": "Quick Launch Test (QLT)",
     "progressPct": 99
    },
    {
-    "name": "GIWA (GIWA)",
-    "progressPct": 99
+    "name": "MGTA6 (MGTA)",
+    "progressPct": 97.21
    }
   ]
  }

@@ -1,22 +1,24 @@
 Evenfield digest
-Data as of block 42551794.
+Data as of block 42592787.
 
 New launches:
-- TRAVEL (TRVL)
-- gg (GG)
-- Cat Anvora (CANVORA)
-- Kokob (KB)
-- Ahmet (AHMET)
-- gAmmora (MMRA)
-- kkkon (KKKON)
-- artbtc (ARTBTC)
-- Feridas Demo (FERIDAS)
+- CRY (CRY)
+- ninja (NINJA)
+- Test peel (TP)
+- Kopi Tubruk Club (TUBRUK)
+- Stage2 Test Token (ST2TEST)
+- SSS (SSS)
+- Ammora Doge (ADOGE)
+- Catseye (CTS)
+- Grand theft manual (GTM)
+- Grand theft manual (GTM)
 
 New graduations:
-- test (TEST)
+- gg (GG)
+- GIWA (GIWA)
 
-This week: 90 new launches.
+This week: 91 new launches.
 Closest to graduation:
 - KongPad Test (KPTEST): 99.04%
-- gg (GG): 99%
-- GIWA (GIWA): 99%
+- Quick Launch Test (QLT): 99%
+- MGTA6 (MGTA): 97.21%
